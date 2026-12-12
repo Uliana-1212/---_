@@ -943,3 +943,600 @@ a {
     }
 
 }
+
+/* ==========================================
+   ОБЩИЕ СТИЛИ ДОПОЛНИТЕЛЬНЫХ СТРАНИЦ
+========================================== */
+
+.subpage-hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.styles-hero {
+    background-color: var(--pink);
+}
+
+.inspiration-hero {
+    background-color: var(--mint);
+}
+
+.subpage-hero-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5%;
+}
+
+.subpage-hero-content {
+    width: 52%;
+}
+
+.subpage-hero-content h1 {
+    font-size: clamp(55px, 7vw, 95px);
+    line-height: 0.95;
+    margin-bottom: 25px;
+}
+
+.styles-hero h1 span {
+    color: var(--yellow);
+}
+
+.inspiration-hero h1 span {
+    color: var(--purple);
+}
+
+.subpage-hero-content > p:not(.eyebrow) {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 470px;
+    margin-bottom: 30px;
+}
+
+.subpage-hero-image {
+    width: 43%;
+    height: 480px;
+    position: relative;
+}
+
+.subpage-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 220px 220px 20px 20px;
+}
+
+.subpage-sticker {
+    position: absolute;
+    top: 20px;
+    right: -25px;
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    color: var(--black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    transform: rotate(12deg);
+}
+
+.inspiration-sticker {
+    background-color: var(--pink);
+    color: var(--white);
+}
+/* ВВОДНЫЕ СЕКЦИИ */
+
+.subpage-intro-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 7%;
+}
+
+.subpage-intro-inner > div:first-child {
+    width: 45%;
+}
+
+.subpage-intro-inner h2,
+.inspiration-intro h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.1;
+}
+
+.subpage-intro-inner h2 span,
+.inspiration-intro h2 span {
+    color: var(--pink);
+}
+
+.subpage-intro-text {
+    width: 50%;
+}
+
+.subpage-intro-text p,
+.inspiration-intro .container > p:not(.eyebrow) {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.subpage-description {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 15px 0 40px;
+}
+/* НАПРАВЛЕНИЯ ДИЗАЙНА */
+
+.directions-section {
+    background-color: #F7F4F0;
+}
+
+.directions-section h2,
+.style-palette-section h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.1;
+}
+
+.direction-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.direction-card {
+    flex: 1 1 260px;
+    background-color: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.direction-card:hover {
+    transform: translateY(-7px);
+}
+
+.direction-card > img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.direction-info {
+    padding: 22px;
+}
+
+.direction-info > span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--pink);
+}
+
+.direction-info h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.direction-info p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.direction-info ul {
+    padding-left: 20px;
+}
+
+.direction-info li {
+    font-size: 13px;
+    line-height: 1.9;
+}
+/* ЦВЕТОВЫЕ ПАЛИТРЫ */
+
+.style-palette-section {
+    background-color: var(--white);
+}
+
+.style-palette-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.style-palette-card {
+    flex: 1 1 220px;
+    padding: 20px;
+    background-color: #F7F4F0;
+    border-radius: 18px;
+}
+
+.palette-preview {
+    display: flex;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 13px;
+    margin-bottom: 20px;
+}
+
+.palette-preview span {
+    flex: 1;
+}
+
+.palette-preview-one span:nth-child(1) {
+    background-color: var(--pink);
+}
+
+.palette-preview-one span:nth-child(2) {
+    background-color: var(--yellow);
+}
+
+.palette-preview-one span:nth-child(3) {
+    background-color: var(--orange);
+}
+
+.palette-preview-two span:nth-child(1) {
+    background-color: var(--mint);
+}
+
+.palette-preview-two span:nth-child(2) {
+    background-color: var(--purple);
+}
+
+.palette-preview-two span:nth-child(3) {
+    background-color: var(--pink);
+}
+
+.palette-preview-three span:nth-child(1) {
+    background-color: var(--orange);
+}
+
+.palette-preview-three span:nth-child(2) {
+    background-color: var(--yellow);
+}
+
+.palette-preview-three span:nth-child(3) {
+    background-color: var(--black);
+}
+
+.style-palette-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.style-palette-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* ФИНАЛЬНЫЙ БЛОК ВТОРОЙ СТРАНИЦЫ */
+
+.subpage-cta {
+    background-color: var(--purple);
+    color: var(--white);
+    padding: 90px 0;
+    text-align: center;
+}
+
+.subpage-cta-inner h2 {
+    font-size: clamp(35px, 6vw, 70px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.subpage-cta-inner > p:not(.eyebrow) {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+/* СТРАНИЦА ВДОХНОВЕНИЯ */
+
+.inspiration-intro h2 {
+    margin-bottom: 20px;
+}
+
+.inspiration-intro .container > p:not(.eyebrow) {
+    max-width: 700px;
+}
+/* ИДЕИ ДЛЯ КОМНАТ */
+
+.inspiration-rooms {
+    background-color: #F7F4F0;
+}
+
+.inspiration-rooms h2,
+.decor-section h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.1;
+}
+
+.inspiration-room-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.inspiration-room-card {
+    flex: 1 1 250px;
+    background-color: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.inspiration-room-card:hover {
+    transform: translateY(-7px);
+}
+
+.inspiration-room-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.inspiration-room-info {
+    padding: 22px;
+}
+
+.inspiration-room-info span {
+    color: var(--pink);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.inspiration-room-info h3 {
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.inspiration-room-info p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+/* ДЕКОРАТИВНЫЕ ПРЕДМЕТЫ */
+
+.decor-section {
+    background-color: var(--white);
+}
+
+.decor-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.decor-item {
+    flex: 1 1 220px;
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.decor-wide {
+    flex-grow: 1.5;
+}
+
+.decor-item img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.decor-item:hover img {
+    transform: scale(1.05);
+}
+
+.decor-item figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 20px 20px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.decor-item figcaption strong {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+}
+
+.decor-item figcaption span {
+    font-size: 13px;
+}
+/* СОЗДАНИЕ MOODBOARD */
+
+.moodboard-section {
+    background-color: var(--yellow);
+}
+
+.moodboard-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 7%;
+}
+
+.moodboard-content {
+    width: 45%;
+}
+
+.moodboard-content h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.moodboard-content h2 span {
+    color: var(--pink);
+}
+
+.moodboard-content > p:not(.eyebrow) {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.moodboard-steps {
+    width: 50%;
+}
+
+.moodboard-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(23,23,23,0.2);
+}
+
+.moodboard-step > span {
+    color: var(--pink);
+    font-family: 'Syne', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.moodboard-step h3 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.moodboard-step p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* ФИНАЛЬНЫЙ БАННЕР ВДОХНОВЕНИЯ */
+
+.inspiration-final {
+    background-color: var(--pink);
+    color: var(--white);
+    text-align: center;
+    padding: 90px 0;
+}
+
+.inspiration-final h2 {
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.inspiration-final .container > p:not(.eyebrow) {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+/* АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ */
+
+@media (max-width: 900px) {
+
+    .direction-card {
+        flex-basis: 40%;
+    }
+
+}
+/* АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ */
+
+@media (max-width: 650px) {
+
+    .subpage-hero {
+        padding: 50px 0;
+    }
+
+    .subpage-hero-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .subpage-hero-content {
+        width: 100%;
+    }
+
+    .subpage-hero-content h1 {
+        font-size: 17vw;
+    }
+
+    .subpage-hero-image {
+        width: 90%;
+        height: 350px;
+        margin: 30px auto 0;
+    }
+
+    .subpage-sticker {
+        width: 85px;
+        height: 85px;
+        right: -15px;
+    }
+
+    .subpage-intro-inner {
+        flex-direction: column;
+    }
+
+    .subpage-intro-inner > div:first-child,
+    .subpage-intro-text {
+        width: 100%;
+    }
+
+    .subpage-intro-text {
+        margin-top: 25px;
+    }
+
+    .direction-card {
+        flex-basis: 100%;
+    }
+
+    .direction-card > img {
+        height: 250px;
+    }
+
+    .style-palette-card {
+        flex-basis: 100%;
+    }
+
+    .inspiration-room-card {
+        flex-basis: 100%;
+    }
+
+    .inspiration-room-card img {
+        height: 260px;
+    }
+
+    .decor-item,
+    .decor-wide {
+        flex-basis: 100%;
+    }
+
+    .decor-item img {
+        height: 280px;
+    }
+
+    .moodboard-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .moodboard-content,
+    .moodboard-steps {
+        width: 100%;
+    }
+
+    .moodboard-steps {
+        margin-top: 30px;
+    }
+
+}
